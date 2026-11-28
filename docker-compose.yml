@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: loyo-postgres
+    environment:
+      POSTGRES_USER: loyo
+      POSTGRES_PASSWORD: loyo
+      POSTGRES_DB: loyo
+    ports:
+      - "5438:5432"
+    volumes:
+      - loyo-pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U loyo"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+volumes:
+  loyo-pg:
