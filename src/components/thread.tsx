@@ -72,7 +72,7 @@ function Header() {
               <span className="absolute inset-0 animate-ping rounded-full bg-mint/60" />
               <span className="relative size-1.5 rounded-full bg-mint" />
             </span>
-            assistente de pontos
+            assistente pessoal
           </p>
         </div>
       </div>

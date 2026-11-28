@@ -6,7 +6,7 @@ const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const space = Space_Grotesk({ variable: "--font-space", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Loyo — assistente de pontos",
+  title: "Loyo — assistente pessoal",
   description: "Pergunte sobre seus pontos e receba cards, barras e jogos em vez de só texto.",
 };
 
